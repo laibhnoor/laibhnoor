@@ -1,9 +1,10 @@
 <h1 align="center">Hi 👋, I'm Laibh Noor</h1>
-<h3 align="center">A passionate frontend developer from IndiaA passionate Full-Stack Developer from Pakistan 🇵🇰 Turning ideas into interactive, scalable, and impactful web experiences.</h3>
+<h3 align="center">A passionate Full-Stack Developer from Pakistan 🇵🇰.</h3>
+<h3 align="center">Turning ideas into interactive, scalable, and impactful web experiences </h3>
 
 - 🌱 I’m currently learning **DevOps and Agentic AI/Computer Vision**
 
-- 📄 Know about my experiences [xSoftware Intern @Triminage](xSoftware Intern @Triminage)
+- 📄 Know about my experiences [xSoftware Intern @Triminage]
 
 - ⚡ Fun fact **I think I am Funny**
 
@@ -16,6 +17,6 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=laibhnoor&show_icons=true&locale=en&layout=compact" alt="laibhnoor" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=laibhnoor&show_icons=true&locale=en" alt="laibhnoor" /></p>
+
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=laibhnoor&" alt="laibhnoor" /></p>
