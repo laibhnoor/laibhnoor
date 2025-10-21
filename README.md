@@ -6,7 +6,6 @@
 
 - 📄 Know about my experiences [xSoftware Intern @Triminage]
 
-- ⚡ Fun fact **I think I am Funny**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
