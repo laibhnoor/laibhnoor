@@ -84,26 +84,6 @@ Some of the things I've been working on include:
 
 ---
 
-## 🌟 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| [UniGuide AI](https://github.com/laibhnoor/UniGuide) | RAG-based university policy assistant with hybrid retrieval and citation-backed answers. | Python, FastAPI, Qdrant, LangChain |
-| CreditWise AI | ML-powered credit default prediction with SHAP explanations and fairness auditing. | Scikit-learn, XGBoost, SHAP |
-| InboxPilot | AI-powered email automation, classification, and scheduling workflows. | n8n, LLMs, Gmail API |
-
-## 🔬 Research Interests
-
-- Large Language Models and LLM Alignment
-- Efficient LLMs and Model Optimization
-- Natural Language Processing
-- Retrieval-Augmented Generation
-- Explainable and Responsible AI
-- Agentic AI Systems
-
-## 🌐 Let's Connect!
-
-I'm always interested in connecting with people working in AI, Machine Learning, Generative AI, and Software Engineering.
 
 Whether it's collaborating on an interesting project, discussing research, or exploring opportunities, feel free to reach out!
 
