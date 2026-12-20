@@ -11,14 +11,12 @@ My focus is on building AI systems that go beyond generating responses: systems 
 ---
 
 
-# ── laibh_noor.yaml ─────────────────────────────────────
-
-model_id:       laibh-noor
-model_type:     AI Engineer in the making
-
-base_model:     BS Computer Science · NUST · Pakistan
-
-architecture:   AI Engineering × Machine Learning × Software Engineering
+```yaml
+# ── laibh_noor.yaml ─────────────────────────────────────────────
+model_id:        laibh-noor
+model_type:      AI Engineer in the making
+base_model:      BS Computer Science · NUST · Pakistan
+architecture:    AI Engineering × Machine Learning × Software Engineering
 
 domains:
   - Generative AI & Large Language Models
@@ -38,24 +36,15 @@ toolkit:
   dev_tools:   Docker · Git · MLflow
 
 featured_work:
-  - UniGuide AI: Hybrid RAG & Semantic Retrieval
+  - UniGuide AI:   Hybrid RAG & Semantic Retrieval
   - CreditWise AI: ML-Based Credit Risk Prediction
-  - InboxPilot: LLM-Powered Workflow Automation
+  - InboxPilot:    LLM-Powered Workflow Automation
 
-research_interests:
-  - LLM Alignment & Optimization
-  - Efficient AI Systems
-  - Natural Language Processing
-  - Explainable AI
-
-workflow:       research → experiment → engineer → deploy
-
-current_status: learning · building · researching
-
-inference:      always improving 🚀
-
-license:        open_to_opportunities
-
+workflow:        research → experiment → engineer → deploy
+current_status:  learning · building · researching
+inference:       always improving 🚀
+license:         open_to_opportunities
+```
 
 ## 🛠️ Tech Stack
 
