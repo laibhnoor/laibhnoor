@@ -84,13 +84,186 @@ Some of the things I've been working on include:
 
 ---
 
+## 🚀 Featured Work
 
-Whether it's collaborating on an interesting project, discussing research, or exploring opportunities, feel free to reach out!
+*Explore my projects — click any project to discover its architecture, implementation and technologies.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-LaibhNoor-181717?style=for-the-badge&logo=github)](https://github.com/laibhnoor)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/laibh-noor-29582226a)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C5CE7?style=for-the-badge&logo=vercel)](https://laibhdev.vercel.app/)
+<details open>
+<summary><strong>🔍 UniGuide AI — RAG-Based University Policy Assistant</strong></summary>
 
----
+<br>
 
-*"Building intelligent systems, one problem at a time."* 🚀
+A Retrieval-Augmented Generation (RAG) application that helps students find accurate answers from official university handbooks. Designed to provide context-aware, citation-backed responses while reducing hallucinations through evidence-based retrieval and abstention.
+
+**⚙️ Architecture**
+
+```text
+       Student Query
+             |
+             ▼
+      FastAPI Backend
+             |
+             ▼
+     Query Processing
+             |
+       ┌─────┴──────┐
+       ▼            ▼
+   BM25 Search   Dense Retrieval
+       |            |
+       └─────┬──────┘
+             ▼
+     Reciprocal Rank Fusion
+             |
+             ▼
+       LLM Reranking
+             |
+             ▼
+    Evidence & Citation Checks
+             |
+       ┌─────┴──────┐
+       ▼            ▼
+   Grounded      Insufficient
+    Answer         Evidence
+```
+
+**✨ Key Features**
+- Hybrid retrieval combining BM25 and dense vector search.
+- Reciprocal Rank Fusion (RRF) for combining retrieval results.
+- LLM-based reranking to improve document relevance.
+- Citation verification and hallucination mitigation.
+- Abstention when retrieved information is insufficient.
+
+**📊 Results**
+- Achieved **0.88 Hit@1 retrieval accuracy** through hybrid search and reranking.
+
+**🛠️ Tech Stack**
+
+`Python` `FastAPI` `RAG` `LangChain` `Qdrant` `PostgreSQL` `BM25` `DeepSeek`
+
+🔗 [View Repository](https://github.com/laibhnoor/UniGuide)
+
+</details>
+
+<details>
+<summary><strong>🤖 InboxPilot — AI-Powered Email Automation Agent</strong></summary>
+
+<br>
+
+An AI-powered email automation system built with n8n and Large Language Models (LLMs) to streamline email management, automate repetitive tasks and connect everyday productivity tools.
+
+**⚙️ Architecture**
+
+```text
+       Incoming Emails
+              |
+              ▼
+         Gmail Trigger
+              |
+              ▼
+       n8n Automation
+              |
+              ▼
+        LLM Processing
+              |
+       ┌──────┼────────┐
+       ▼      ▼        ▼
+   Classify  Priority  Extract
+    Email    Detection Information
+       |      |        |
+       └──────┼────────┘
+              |
+              ▼
+       AI-Generated Reply
+              |
+        ┌─────┴─────┐
+        ▼           ▼
+    Gmail Draft  Google Sheets
+        |
+        ▼
+   Calendar Scheduling
+```
+
+**✨ Key Features**
+- Automated email classification and categorization.
+- LLM-powered priority detection.
+- Structured information extraction from emails.
+- AI-generated email replies and Gmail drafts.
+- Integration with Google Sheets and Google Calendar.
+- Automated scheduling workflows.
+
+**🛠️ Tech Stack**
+
+`n8n` `LLMs` `OpenRouter API` `Gmail API` `Google Sheets` `Google Calendar`
+
+</details>
+
+<details>
+<summary><strong>📊 CreditWise AI — Explainable Credit Risk Prediction</strong></summary>
+
+<br>
+
+An end-to-end Machine Learning project that predicts the probability of credit card default using historical financial and repayment data. Combines predictive modeling, explainable AI and fairness auditing to support more informed credit risk assessments.
+
+**⚙️ Architecture**
+
+```text
+      Credit Card Dataset
+        (30,000 Records)
+               |
+               ▼
+       Data Preprocessing
+               |
+               ▼
+       Feature Engineering
+               |
+               ▼
+       Model Development
+               |
+      ┌────────┼─────────┐
+      ▼        ▼         ▼
+ Logistic   Decision   Random
+ Regression  Tree      Forest
+      |        |         |
+      └────────┼─────────┘
+               |
+          XGBoost
+               |
+               ▼
+       Model Evaluation
+               |
+               ▼
+       Random Forest
+               |
+        ┌──────┴──────┐
+        ▼             ▼
+  Default Risk     SHAP
+  Probability    Explainability
+        |             |
+        ▼             ▼
+   Risk Band     Top Risk Factors
+```
+
+**✨ Key Features**
+- Compared Logistic Regression, Decision Tree, Random Forest and XGBoost.
+- Feature engineering and preprocessing pipelines.
+- Probability-based classification into Low, Medium and High risk.
+- SHAP-based explanations for individual predictions.
+- Demographic fairness auditing.
+- ML experiment tracking using MLflow.
+
+**📊 Model Performance**
+
+| Metric | Result |
+|:---|:---:|
+| ROC-AUC | **0.780** |
+| PR-AUC | **0.558** |
+| Recall | **54%** |
+| Precision | **55%** |
+
+*Evaluated on a held-out test set.*
+
+**🛠️ Tech Stack**
+
+`Python` `Scikit-learn` `XGBoost` `SHAP` `Pandas` `NumPy` `MLflow` `FastAPI` `PostgreSQL` `React` `Docker`
+
+</details>
