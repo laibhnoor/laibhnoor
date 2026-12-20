@@ -10,28 +10,52 @@ My focus is on building AI systems that go beyond generating responses: systems 
 
 ---
 
-## 🚀 What I'm Interested In
 
-I'm particularly interested in the engineering behind practical AI applications:
+# ── laibh_noor.yaml ─────────────────────────────────────
 
-- 🤖 **Generative AI & LLMs:** Building applications powered by Large Language Models.
-- 🔍 **Retrieval-Augmented Generation:** Developing RAG pipelines, hybrid search, embeddings, and reranking.
-- 🧠 **Machine Learning:** Model development, feature engineering, evaluation, and explainable AI.
-- 🧩 **AI Agents & Automation:** Building intelligent workflows and tool-integrated agents.
-- 📊 **NLP & Information Retrieval:** Improving how systems understand, retrieve, and process information.
-- ⚙️ **AI Engineering:** Connecting models, APIs, databases, and applications into functional AI systems.
+model_id:       laibh-noor
+model_type:     AI Engineer in the making
 
-## 💡 What I Build
+base_model:     BS Computer Science · NUST · Pakistan
 
-I enjoy working on problems where information is scattered, workflows are repetitive, and traditional applications aren't intelligent enough.
+architecture:   AI Engineering × Machine Learning × Software Engineering
 
-Some of the things I've been working on include:
+domains:
+  - Generative AI & Large Language Models
+  - Retrieval-Augmented Generation (RAG)
+  - Machine Learning & Explainable AI
+  - NLP & Information Retrieval
+  - AI Agents & Workflow Automation
 
-- Building RAG-based assistants that answer questions using trusted documents and provide source citations.
-- Implementing hybrid retrieval pipelines combining BM25, dense embeddings, and Reciprocal Rank Fusion.
-- Developing ML models for credit risk prediction with explainability using SHAP.
-- Creating AI-powered automation workflows for email classification, information extraction, and scheduling.
-- Exploring LLM alignment, model efficiency, and AI research.
+toolkit:
+  languages:   Python · JavaScript · TypeScript · SQL
+  ai_ml:       PyTorch · Scikit-learn · XGBoost · SHAP
+  llm_stack:   LangChain · Qdrant · BM25 · RAG
+  backend:     FastAPI · Node.js · Express
+  frontend:    React · Next.js · Tailwind CSS
+  databases:   PostgreSQL · MongoDB · Supabase
+  automation:  n8n · LLM APIs
+  dev_tools:   Docker · Git · MLflow
+
+featured_work:
+  - UniGuide AI: Hybrid RAG & Semantic Retrieval
+  - CreditWise AI: ML-Based Credit Risk Prediction
+  - InboxPilot: LLM-Powered Workflow Automation
+
+research_interests:
+  - LLM Alignment & Optimization
+  - Efficient AI Systems
+  - Natural Language Processing
+  - Explainable AI
+
+workflow:       research → experiment → engineer → deploy
+
+current_status: learning · building · researching
+
+inference:      always improving 🚀
+
+license:        open_to_opportunities
+
 
 ## 🛠️ Tech Stack
 
