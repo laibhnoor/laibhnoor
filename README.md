@@ -1,15 +1,20 @@
-# 👋 Hi there, I'm Laibh Noor!
+<div align="center">
 
-### AI Engineer | LLM Engineering | Generative AI | Machine Learning
+# Hi, I'm Laibh Noor 👋
 
-I'm a Computer Science undergraduate at **NUST (National University of Sciences and Technology)**, passionate about building intelligent applications that combine Machine Learning, Generative AI, and Software Engineering.
+**AI Engineer in the making** · LLM Engineering · Generative AI · Machine Learning
 
-I enjoy exploring how AI can solve real-world problems — from building Retrieval-Augmented Generation (RAG) systems and intelligent agents to developing ML pipelines and automating complex workflows.
+*Computer Science @ NUST, Pakistan*
 
-My focus is on building AI systems that go beyond generating responses: systems that can retrieve relevant information, reason over data, interact with tools, and deliver reliable results.
+</div>
 
 ---
 
+## 🧠 About
+
+I build AI systems that do more than generate text. They **retrieve** the right information, **reason** over data, **use tools** and give **reliable, grounded** results.
+
+My work covers RAG pipelines, intelligent agents, explainable ML and workflow automation. Each project goes from research to a deployed system.
 
 ```yaml
 # ── laibh_noor.yaml ─────────────────────────────────────────────
@@ -25,20 +30,10 @@ domains:
   - NLP & Information Retrieval
   - AI Agents & Workflow Automation
 
-toolkit:
-  languages:   Python · JavaScript · TypeScript · SQL
-  ai_ml:       PyTorch · Scikit-learn · XGBoost · SHAP
-  llm_stack:   LangChain · Qdrant · BM25 · RAG
-  backend:     FastAPI · Node.js · Express
-  frontend:    React · Next.js · Tailwind CSS
-  databases:   PostgreSQL · MongoDB · Supabase
-  automation:  n8n · LLM APIs
-  dev_tools:   Docker · Git · MLflow
-
 featured_work:
   - UniGuide AI:   Hybrid RAG & Semantic Retrieval
-  - CreditWise AI: ML-Based Credit Risk Prediction
-  - InboxPilot:    LLM-Powered Workflow Automation
+  - CreditWise AI: Explainable Credit Risk Prediction
+  - InboxPilot:    LLM-Powered Email Automation
 
 workflow:        research → experiment → engineer → deploy
 current_status:  learning · building · researching
@@ -46,237 +41,199 @@ inference:       always improving 🚀
 license:         open_to_opportunities
 ```
 
+---
+
 ## 🛠️ Tech Stack
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**AI / Machine Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge)
-![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-**LLM Engineering & Generative AI**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-6C5CE7?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/LLM%20APIs-412991?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-00897B?style=for-the-badge)
-
-**Search & Databases**
-
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
-
-**Backend & Frontend**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-**Tools & Automation**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+| | |
+|:--|:--|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=white) |
+| **AI / ML** | ![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-161b22?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-161b22?style=flat-square) ![LightGBM](https://img.shields.io/badge/LightGBM-161b22?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-161b22?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-161b22?style=flat-square&logo=huggingface&logoColor=white) |
+| **LLM & GenAI** | ![LangChain](https://img.shields.io/badge/LangChain-161b22?style=flat-square&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-161b22?style=flat-square) ![LLM APIs](https://img.shields.io/badge/LLM_APIs-161b22?style=flat-square) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-161b22?style=flat-square) |
+| **Search & Data** | ![Qdrant](https://img.shields.io/badge/Qdrant-161b22?style=flat-square) ![BM25](https://img.shields.io/badge/BM25-161b22?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=white) |
+| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=white) |
+| **Tools & Automation** | ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-161b22?style=flat-square&logo=mlflow&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-161b22?style=flat-square&logo=n8n&logoColor=white) ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=white) |
 
 ---
 
 ## 🚀 Featured Work
 
-*Explore my projects — click any project to discover its architecture, implementation and technologies.*
+*Click a project to see its architecture, highlights and stack.*
 
 <details open>
-<summary><strong>🔍 UniGuide AI — RAG-Based University Policy Assistant</strong></summary>
+<summary><b>🔍 UniGuide AI</b> — RAG-based university policy assistant</summary>
 
 <br>
 
-A Retrieval-Augmented Generation (RAG) application that helps students find accurate answers from official university handbooks. Designed to provide context-aware, citation-backed responses while reducing hallucinations through evidence-based retrieval and abstention.
+> Answers student questions from official university handbooks with cited, grounded responses, and declines to answer when the evidence is too weak.
 
 **⚙️ Architecture**
 
 ```text
-       Student Query
-             |
-             ▼
-      FastAPI Backend
-             |
-             ▼
-     Query Processing
-             |
-       ┌─────┴──────┐
-       ▼            ▼
-   BM25 Search   Dense Retrieval
-       |            |
-       └─────┬──────┘
-             ▼
-     Reciprocal Rank Fusion
-             |
-             ▼
-       LLM Reranking
-             |
-             ▼
-    Evidence & Citation Checks
-             |
-       ┌─────┴──────┐
-       ▼            ▼
-   Grounded      Insufficient
-    Answer         Evidence
+              Student Query
+                    │
+                    ▼
+             FastAPI Backend
+                    │
+                    ▼
+            Query Processing
+                    │
+          ┌─────────┴─────────┐
+          ▼                   ▼
+     BM25 Search       Dense Retrieval
+          │                   │
+          └─────────┬─────────┘
+                    ▼
+         Reciprocal Rank Fusion
+                    │
+                    ▼
+              LLM Reranking
+                    │
+                    ▼
+       Evidence & Citation Checks
+                    │
+          ┌─────────┴─────────┐
+          ▼                   ▼
+   Grounded Answer         Abstain
+     + Citations       (low evidence)
 ```
 
-**✨ Key Features**
-- Hybrid retrieval combining BM25 and dense vector search.
-- Reciprocal Rank Fusion (RRF) for combining retrieval results.
-- LLM-based reranking to improve document relevance.
-- Citation verification and hallucination mitigation.
-- Abstention when retrieved information is insufficient.
+**✨ Highlights**
+- Hybrid retrieval: BM25 keyword search + dense vector search
+- Reciprocal Rank Fusion to merge results, then LLM reranking
+- Citation verification to reduce hallucinations
+- Abstains instead of guessing when evidence is insufficient
 
 **📊 Results**
-- Achieved **0.88 Hit@1 retrieval accuracy** through hybrid search and reranking.
 
-**🛠️ Tech Stack**
+| Metric | Result |
+|:--|:--:|
+| Hit@1 retrieval accuracy | **0.88** |
 
-`Python` `FastAPI` `RAG` `LangChain` `Qdrant` `PostgreSQL` `BM25` `DeepSeek`
+**🛠️ Stack** &nbsp; `Python` `FastAPI` `LangChain` `Qdrant` `PostgreSQL` `BM25` `DeepSeek`
 
 🔗 [View Repository](https://github.com/laibhnoor/UniGuide)
 
 </details>
 
 <details>
-<summary><strong>🤖 InboxPilot — AI-Powered Email Automation Agent</strong></summary>
+<summary><b>📊 CreditWise AI</b> — Explainable credit risk prediction</summary>
 
 <br>
 
-An AI-powered email automation system built with n8n and Large Language Models (LLMs) to streamline email management, automate repetitive tasks and connect everyday productivity tools.
+> Predicts the probability of credit card default from repayment history and explains each prediction, with fairness audits built in.
 
 **⚙️ Architecture**
 
 ```text
-       Incoming Emails
-              |
-              ▼
-         Gmail Trigger
-              |
-              ▼
-       n8n Automation
-              |
-              ▼
-        LLM Processing
-              |
-       ┌──────┼────────┐
-       ▼      ▼        ▼
-   Classify  Priority  Extract
-    Email    Detection Information
-       |      |        |
-       └──────┼────────┘
-              |
-              ▼
-       AI-Generated Reply
-              |
-        ┌─────┴─────┐
-        ▼           ▼
-    Gmail Draft  Google Sheets
-        |
-        ▼
-   Calendar Scheduling
+               Credit Card Dataset
+                (30,000 records)
+                        │
+                        ▼
+               Data Preprocessing
+                        │
+                        ▼
+               Feature Engineering
+                        │
+                        ▼
+                 Model Training
+                        │
+      ┌───────────┬─────┴─────┬───────────┐
+      ▼           ▼           ▼           ▼
+  Logistic    Decision     Random      XGBoost
+ Regression     Tree       Forest
+      │           │           │           │
+      └───────────┴─────┬─────┴───────────┘
+                        ▼
+             Evaluation & Selection
+                        │
+                        ▼
+               Best: Random Forest
+                        │
+              ┌─────────┴─────────┐
+              ▼                   ▼
+        Default Risk            SHAP
+         Probability        Explanations
+              │                   │
+              ▼                   ▼
+          Risk Band       Top Risk Factors
 ```
 
-**✨ Key Features**
-- Automated email classification and categorization.
-- LLM-powered priority detection.
-- Structured information extraction from emails.
-- AI-generated email replies and Gmail drafts.
-- Integration with Google Sheets and Google Calendar.
-- Automated scheduling workflows.
+**✨ Highlights**
+- Compared Logistic Regression, Decision Tree, Random Forest and XGBoost
+- Preprocessing and feature engineering pipelines
+- Sorts customers into Low, Medium and High risk bands
+- SHAP explanations for each individual prediction
+- Demographic fairness auditing
+- Experiment tracking with MLflow
 
-**🛠️ Tech Stack**
-
-`n8n` `LLMs` `OpenRouter API` `Gmail API` `Google Sheets` `Google Calendar`
-
-</details>
-
-<details>
-<summary><strong>📊 CreditWise AI — Explainable Credit Risk Prediction</strong></summary>
-
-<br>
-
-An end-to-end Machine Learning project that predicts the probability of credit card default using historical financial and repayment data. Combines predictive modeling, explainable AI and fairness auditing to support more informed credit risk assessments.
-
-**⚙️ Architecture**
-
-```text
-      Credit Card Dataset
-        (30,000 Records)
-               |
-               ▼
-       Data Preprocessing
-               |
-               ▼
-       Feature Engineering
-               |
-               ▼
-       Model Development
-               |
-      ┌────────┼─────────┐
-      ▼        ▼         ▼
- Logistic   Decision   Random
- Regression  Tree      Forest
-      |        |         |
-      └────────┼─────────┘
-               |
-          XGBoost
-               |
-               ▼
-       Model Evaluation
-               |
-               ▼
-       Random Forest
-               |
-        ┌──────┴──────┐
-        ▼             ▼
-  Default Risk     SHAP
-  Probability    Explainability
-        |             |
-        ▼             ▼
-   Risk Band     Top Risk Factors
-```
-
-**✨ Key Features**
-- Compared Logistic Regression, Decision Tree, Random Forest and XGBoost.
-- Feature engineering and preprocessing pipelines.
-- Probability-based classification into Low, Medium and High risk.
-- SHAP-based explanations for individual predictions.
-- Demographic fairness auditing.
-- ML experiment tracking using MLflow.
-
-**📊 Model Performance**
+**📊 Results** *(held-out test set)*
 
 | Metric | Result |
-|:---|:---:|
+|:--|:--:|
 | ROC-AUC | **0.780** |
 | PR-AUC | **0.558** |
 | Recall | **54%** |
 | Precision | **55%** |
 
-*Evaluated on a held-out test set.*
-
-**🛠️ Tech Stack**
-
-`Python` `Scikit-learn` `XGBoost` `SHAP` `Pandas` `NumPy` `MLflow` `FastAPI` `PostgreSQL` `React` `Docker`
+**🛠️ Stack** &nbsp; `Python` `Scikit-learn` `XGBoost` `SHAP` `Pandas` `NumPy` `MLflow` `FastAPI` `PostgreSQL` `React` `Docker`
 
 </details>
+
+<details>
+<summary><b>🤖 InboxPilot</b> — AI-powered email automation agent</summary>
+
+<br>
+
+> An n8n + LLM agent that sorts, prioritizes and drafts replies to email, then sends the results to Sheets and Calendar.
+
+**⚙️ Architecture**
+
+```text
+               Incoming Emails
+                      │
+                      ▼
+                Gmail Trigger
+                      │
+                      ▼
+                n8n Workflow
+                      │
+                      ▼
+               LLM Processing
+                      │
+        ┌─────────────┼─────────────┐
+        ▼             ▼             ▼
+    Classify        Detect       Extract
+      Email        Priority      Details
+        │             │             │
+        └─────────────┼─────────────┘
+                      ▼
+            AI-Generated Reply
+                      │
+            ┌─────────┴─────────┐
+            ▼                   ▼
+       Gmail Draft        Google Sheets
+            │
+            ▼
+      Calendar Event
+```
+
+**✨ Highlights**
+- Automatic email classification and categorization
+- LLM-powered priority detection
+- Pulls structured details out of email text
+- Writes AI-generated replies as Gmail drafts
+- Logs to Google Sheets and books events in Google Calendar
+
+**🛠️ Stack** &nbsp; `n8n` `LLMs` `OpenRouter API` `Gmail API` `Google Sheets` `Google Calendar`
+
+</details>
+
+---
+
+<div align="center">
+
+**Open to internships, research roles and collaborations** 🤝
+
+</div>
